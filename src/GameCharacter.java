@@ -1,4 +1,4 @@
-public class GameChacter {
+public class GameCharacter {
     private String name;
     private int level;
 
@@ -37,4 +37,3 @@ public class GameChacter {
         return name + " (Lv " + level + ") - " + getRole();
     }
 }
-
